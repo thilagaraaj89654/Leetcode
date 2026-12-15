@@ -4,7 +4,7 @@ class Solution {
         int right = 0;
         for (int pile : piles) {
             right = Math.max(right, pile);
-        }
+        } 
 
         while (left < right) {
             int mid = left + (right - left) / 2;
